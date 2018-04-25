@@ -1,5 +1,5 @@
 ### Forums:
-* [Unity Forum Threads on ECS and Job System] (https://forum.unity.com/forums/entity-component-system-and-c-job-system.147/)
+* [Unity Forum Threads on ECS and Job System](https://forum.unity.com/forums/entity-component-system-and-c-job-system.147/): The 
 
 ### Videos:
 * [Data-Oriented Design and C++](https://www.youtube.com/watch?v=rX0ItVEVjHc): Mike Acton's presentation at CppCon 2014.
