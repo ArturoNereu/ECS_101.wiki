@@ -13,4 +13,7 @@
 
 ### Repositories:
 - [Entity Component System Samples](https://github.com/Unity-Technologies/EntityComponentSystemSamples) ECS Samples by Unity.
+
+- [Twin Stick Shooter Project](https://github.com/Unity-Technologies/EntityComponentSystemSamples/tree/master/TwoStickShooter) A game re made using the three approaches; classic, hybrid and pure ECS. 
+
 - [C# JobSystem Cookbook](https://github.com/stella3d/job-system-cookbook): A series of demos demonstrating the Job System.
