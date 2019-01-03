@@ -1,6 +1,9 @@
 ### Documentation:
 - [ECS Documentation](https://github.com/Unity-Technologies/EntityComponentSystemSamples/blob/master/Documentation/index.md) Official Documentation from Unity.
 
+### Books:
+- [DoD Design](http://www.dataorienteddesign.com) Data Oriented Design Book.
+
 ### Forums:
 - [Unity Forum Threads on ECS and Job System](https://forum.unity.com/forums/entity-component-system-and-c-job-system.147/): The ECS and Job System Unity Forum.
 
